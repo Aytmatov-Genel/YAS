@@ -1,0 +1,16 @@
+{
+  "name": "yas-council",
+  "version": "1.0.0",
+  "description": "YAŞ | A voting and appointments engine for multiplayer simulations",
+  "private": true,
+  "license": "MIT",
+  "author": "Aytmatov-Genel",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "demo": "node examples/session.ts",
+    "test": "node --test test/*.test.ts"
+  }
+}
